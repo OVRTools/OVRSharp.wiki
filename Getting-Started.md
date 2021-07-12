@@ -48,6 +48,7 @@ public class MyCoolApp : Application {
     overlay = new Overlay("my_cool_overlay", "My Cool Overlay");
   }
 }
+
 ```
 
 To prevent our program from closing instantly, add `Console.ReadLine()` to the end of your `Main` method.
